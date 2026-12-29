@@ -11,7 +11,7 @@ I design secure, resilient cloud infrastructure, with experience in Azure landin
 
 ## Portfolio Projects
 
-These repositories are under development as independent architecture case studies and hands-on labs.
+These repositories contain independent architecture case studies and proposed hands-on labs. Implementation and test status are documented in each project.
 
 | Project | Focus |
 | --- | --- |
@@ -21,6 +21,8 @@ These repositories are under development as independent architecture case studie
 | [Terraform Multi-Cloud Infrastructure](https://github.com/blera-cloud/terraform-multicloud-infrastructure) | Reusable infrastructure as code and validation |
 | [Azure Monitor & Observability](https://github.com/blera-cloud/azure-monitor-observability) | Application health, telemetry and alerting |
 | [Cloud Security & Governance](https://github.com/blera-cloud/cloud-security-governance) | Private networking, access control and security guardrails |
+| [Azure FinOps & Cost Management](https://github.com/blera-cloud/azure-finops-cost-management) | Budget alerts, allocation and responsible optimization |
+| [AI Cloud Infrastructure](https://github.com/blera-cloud/ai-cloud-infrastructure) | Secure Kubernetes platforms, GPU capacity and inference operations |
 
 ## Portfolio Principles
 
