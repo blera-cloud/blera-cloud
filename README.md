@@ -1,16 +1,27 @@
-## Hi there 👋
+# Barikilign (Barko) Lera | Cloud Infrastructure Architect
 
-<!--
-**blera-cloud/blera-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design secure, resilient cloud infrastructure, with experience in Azure landing zones, hybrid networking, cloud migration, disaster recovery and application monitoring.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Azure and AWS infrastructure modernization
+- Terraform and infrastructure automation
+- Kubernetes, GPU infrastructure and AI workload platforms
+- Cloud security, governance and operational reliability
+
+## Portfolio Projects
+
+These repositories are under development as independent architecture case studies and hands-on labs.
+
+| Project | Focus |
+| --- | --- |
+| [Azure Enterprise Landing Zone](https://github.com/blera-cloud/azure-enterprise-landing-zone) | Governance, identity and hub-spoke networking |
+| [Azure Disaster Recovery](https://github.com/blera-cloud/azure-disaster-recovery) | Cross-region resilience and recovery design |
+| [AWS Enterprise Modernization](https://github.com/blera-cloud/aws-enterprise-modernization) | Multi-account architecture, EKS, RDS and hybrid connectivity |
+| [Terraform Multi-Cloud Infrastructure](https://github.com/blera-cloud/terraform-multicloud-infrastructure) | Reusable infrastructure as code and validation |
+| [Azure Monitor & Observability](https://github.com/blera-cloud/azure-monitor-observability) | Application health, telemetry and alerting |
+| [Cloud Security & Governance](https://github.com/blera-cloud/cloud-security-governance) | Private networking, access control and security guardrails |
+
+## Portfolio Principles
+
+I use fictional requirements, synthetic data and independent lab environments. Designs, simulations and deployed experiments will be labeled clearly. No employer or client data is included.
