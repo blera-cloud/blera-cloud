@@ -11,7 +11,7 @@ I design secure, resilient cloud infrastructure, with experience in Azure landin
 
 ## Portfolio Projects
 
-These repositories contain independent architecture case studies and proposed hands-on labs. Implementation and test status are documented in each project.
+These repositories contain independent architecture case studies and proposed hands-on labs. Each includes architecture diagrams, implementation guidance and acceptance criteria.
 
 | Project | Focus |
 | --- | --- |
