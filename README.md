@@ -1,4 +1,4 @@
-# Barikilign (Barko) Lera | Cloud Infrastructure Architect
+# Barko Lera | Cloud Infrastructure Architect
 
 I design secure, resilient cloud infrastructure, with experience in Azure landing zones, hybrid networking, cloud migration, disaster recovery and application monitoring.
 
